@@ -3,6 +3,10 @@
 
 Proyecto de exploración y registro de un mapa de Backrooms en Roblox.
 
+## Juego original
+
+[The Backrooms - Roblox](https://www.roblox.com/es/games/10576142169/The-Backrooms)
+
 ## Video de exploración
 
 [Ver o descargar map.mp4](https://drive.google.com/uc?export=download&id=1VjDy96aNAIcxeiTvdO0R1QuFRC0YS6rM)
