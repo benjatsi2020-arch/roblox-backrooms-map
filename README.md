@@ -14,10 +14,6 @@ Proyecto de exploración y registro de un mapa de Backrooms en Roblox.
 - `LICENSE`: licencia del proyecto.
 - `.gitignore`: archivos ignorados por Git.
 
-## Estado
-
-Proyecto en desarrollo.
-
 ## Aviso
 
 Roblox y Backrooms pertenecen a sus respectivos creadores.
