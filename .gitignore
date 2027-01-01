@@ -1,0 +1,5 @@
+# Local videos (shared through links)
+*.mp4
+
+# Temporary files
+*.tmp
